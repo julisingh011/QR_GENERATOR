@@ -148,7 +148,7 @@ https://github.com/julisingh011
 
 **LinkedIn**
 
-Add your LinkedIn profile here
+https://www.linkedin.com/in/julisingh118/
 
 ---
 
